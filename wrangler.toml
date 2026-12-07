@@ -1,0 +1,13 @@
+name = "bountyproof"
+main = "dist/worker.js"
+compatibility_date = "2026-12-07"
+compatibility_flags = ["nodejs_compat"]
+
+[observability]
+enabled = true
+
+[triggers]
+crons = ["0 */6 * * *"]
+
+[vars]
+PAY_TO = "0x8cdcbcac0453b1e94aff0ddb552d409fea6b7f9f"

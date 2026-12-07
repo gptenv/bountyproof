@@ -1,0 +1,20 @@
+{
+  "name": "bountyproof",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "description": "Evidence-first bounty availability and funding checks for coding agents",
+  "scripts": {
+    "build": "esbuild src/worker.js --bundle --platform=browser --format=esm --target=es2022 --external:url --external:node:async_hooks --outfile=dist/worker.js"
+  },
+  "dependencies": {
+    "@x402/core": "2.30.0",
+    "@x402/evm": "2.30.0",
+    "@x402/hono": "2.30.0",
+    "hono": "4.13.7"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

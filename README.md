@@ -41,6 +41,10 @@ npm install
 npm run build
 ```
 
+## Support
+
+If BountyProof is useful to you, support its continued maintenance through [defcron on GitHub Sponsors](https://github.com/sponsors/defcron) or [gptenv on GitHub Sponsors](https://github.com/sponsors/gptenv).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
